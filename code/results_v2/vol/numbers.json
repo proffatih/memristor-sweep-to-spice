@@ -1,0 +1,8 @@
+{
+ "n_loops": 25,
+ "n_fits": 350,
+ "n_failed": 0,
+ "loops_by_class": {
+  "Perovskite": 25
+ }
+}

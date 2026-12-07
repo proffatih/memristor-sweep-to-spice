@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/open_raw/*
+!data/open_raw/SOURCES.md
+code/results_v2/*.log
+figures/

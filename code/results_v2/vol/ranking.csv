@@ -1,0 +1,15 @@
+model,Perovskite
+DMM,1.0
+DMM+relax,2.0
+JART-VCM,12.0
+JART-VCM+relax,8.0
+Joglekar,14.0
+Joglekar+relax,7.0
+Stanford-PKU,5.0
+Stanford-PKU+relax,4.0
+TEAM,13.0
+TEAM+relax,11.0
+VTEAM,10.0
+VTEAM+relax,9.0
+Yakopcic,6.0
+Yakopcic+relax,3.0

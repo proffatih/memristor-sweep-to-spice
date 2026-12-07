@@ -96,4 +96,4 @@ is unpacked with `bsdtar` or, if absent, the system libarchive through
 
 ## Licence
 
-Code: MIT. Own measurement data (`data/own`): CC BY 4.0.
+Code: MIT (`LICENSE`). Own measurement data (`data/own`): CC BY 4.0 (`data/own/LICENSE`).
